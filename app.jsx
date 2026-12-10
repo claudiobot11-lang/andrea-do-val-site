@@ -183,7 +183,7 @@ function App() {
             </h2>
             <div className="sobre__body">
               <p>
-                Sou Andrea do Val, psicóloga clínica com longa experiência
+                Sou Andrea do Val, psicóloga clínica e psicanalista, com longa experiência
                 em atendimento a adultos e idosos. Trabalho a partir de uma escuta cuidadosa,
                 ética e construída em parceria — sem fórmulas prontas.
               </p>
@@ -200,7 +200,7 @@ function App() {
               </div>
               <div className="sobre__cred">
                 <div className="sobre__cred-key">Formação</div>
-                <div className="sobre__cred-val">Psicologia Clínica</div>
+                <div className="sobre__cred-val">Psicologia Clínica · Psicanálise</div>
               </div>
               <div className="sobre__cred">
                 <div className="sobre__cred-key">Atende</div>
