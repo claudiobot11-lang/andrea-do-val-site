@@ -200,7 +200,7 @@ function App() {
               </div>
               <div className="sobre__cred">
                 <div className="sobre__cred-key">Formação</div>
-                <div className="sobre__cred-val">Psicologia Clínica · Pós-Graduada em Psicanálise</div>
+                <div className="sobre__cred-val">Psicologia Clínica<br/>Pós-Graduada em Psicanálise</div>
               </div>
               <div className="sobre__cred">
                 <div className="sobre__cred-key">Atende</div>
