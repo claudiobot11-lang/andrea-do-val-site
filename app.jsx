@@ -101,7 +101,7 @@ function App() {
             </h1>
             <p className="hero__lead">
               Psicoterapia online para adultos e idosos. Atendimento por videochamada,
-              com escuta atenta, ética e acolhimento — onde você estiver.
+              com escuta atenta, ética e acolhimento, onde você estiver.
             </p>
             <div className="hero__ctas">
               <button className="btn btn--primary" onClick={() => scrollTo("contato")}>
@@ -185,10 +185,10 @@ function App() {
               <p>
                 Sou Andrea do Val, psicóloga clínica e pós-graduada em Psicanálise, com longa experiência
                 em atendimento a adultos e idosos. Trabalho a partir de uma escuta cuidadosa,
-                ética e construída em parceria — sem fórmulas prontas.
+                ética e construída em parceria, sem fórmulas prontas.
               </p>
               <p>
-                Meu trabalho parte da ideia de que falar é, em si, um ato terapêutico — desde que
+                Meu trabalho parte da ideia de que falar é, em si, um ato terapêutico, desde que
                 exista um espaço seguro para isso. É esse espaço que ofereço: confidencial,
                 acolhedor, e adaptado ao seu ritmo.
               </p>
@@ -232,11 +232,11 @@ function App() {
           <div className="atuacao__grid">
             {[
               { t: "Ansiedade & estresse", d: "Pensamentos acelerados, insônia, sensação constante de cobrança ou de não dar conta." },
-              { t: "Luto & perdas", d: "Lidar com a ausência de alguém querido, ou com perdas simbólicas — papéis, projetos, tempo." },
+              { t: "Luto & perdas", d: "Lidar com a ausência de alguém querido, ou com perdas simbólicas: papéis, projetos, tempo." },
               { t: "Envelhecer com sentido", d: "Aposentadoria, mudanças no corpo, no papel familiar, e a busca por um lugar próprio nessa fase." },
-              { t: "Cuidar de quem cuida", d: "Filhos e familiares cuidadores de idosos — o peso, a culpa, o cansaço, e o direito ao próprio cuidado." },
+              { t: "Cuidar de quem cuida", d: "Filhos e familiares cuidadores de idosos: o peso, a culpa, o cansaço, e o direito ao próprio cuidado." },
               { t: "Relações & vínculos", d: "Conflitos familiares, dificuldades em relacionamentos, padrões que se repetem." },
-              { t: "Transições de vida", d: "Mudanças, separações, decisões grandes — e a sensação de estar 'entre' duas vidas." },
+              { t: "Transições de vida", d: "Mudanças, separações, decisões grandes e a sensação de estar entre duas vidas." },
             ].map((c, i) => (
               <article className="card" key={i}>
                 <div className="card__num">{String(i+1).padStart(2,"0")}</div>
@@ -322,7 +322,7 @@ function App() {
           <div className="faq__list">
             {[
               { q: "Atendimento online funciona mesmo?", a: "Sim. A pesquisa em psicologia clínica mostra que a terapia por videochamada tem eficácia comparável ao atendimento presencial, desde que feita por profissional qualificado e em ambiente adequado dos dois lados." },
-              { q: "E se eu não souber muito de tecnologia?", a: "Tudo é simples — basta um celular, tablet ou computador com câmera, e uma conexão estável. No primeiro contato eu te explico o passo a passo, sem pressa." },
+              { q: "E se eu não souber muito de tecnologia?", a: "Tudo é simples. Basta um celular, tablet ou computador com câmera, e uma conexão estável. No primeiro contato eu te explico o passo a passo, sem pressa." },
               { q: "Quanto tempo dura a terapia?", a: "Não existe uma resposta única. Algumas pessoas vêm para um momento específico, outras seguem por anos. Conversamos sobre isso ao longo do processo, sem nenhum compromisso de continuidade que não faça sentido pra você." },
               { q: "Atende pelo plano de saúde?", a: "O atendimento é particular." },
             ].map((f, i) => (
@@ -416,7 +416,7 @@ function App() {
             <img src="logo-andrea.png" alt="Andrea do Val" className="footer__brand-logo" />
           </div>
           <div className="footer__copy">
-            © 2026 Psicóloga Andrea do Val — Atendimento online.<br/>
+            © 2026 Psicóloga Andrea do Val. Atendimento online.<br/>
             Todos os direitos reservados.
           </div>
         </div>
